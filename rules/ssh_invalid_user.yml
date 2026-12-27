@@ -1,0 +1,18 @@
+title: SSH Invalid User Enumeration
+id: 8a4b2d3f-5c6e-4f7a-9b0c-2d3e4f5a6b7c
+status: test
+description: Detects SSH login attempts for usernames that do not exist on the server.
+author: Faizan Shahid
+date: 2026-12-27
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        Image|endswith: '/sshd'
+        Message|contains: 'Invalid user'
+    condition: selection
+level: medium
+tags:
+    - attack.discovery
+    - attack.t1087.001

@@ -1,0 +1,18 @@
+title: SSH Failed Password Attempt
+id: 7f3a1c2e-4b5d-4e6f-8a9b-1c2d3e4f5a6b
+status: test
+description: Detects a failed SSH password attempt against the SOC lab server.
+author: Faizan Shahid
+date: 2026-12-27
+logsource:
+    product: linux
+    service: sshd
+detection:
+    selection:
+        Image|endswith: '/sshd'
+        Message|contains: 'Failed password'
+    condition: selection
+level: high
+tags:
+    - attack.credential_access
+    - attack.t1110.001

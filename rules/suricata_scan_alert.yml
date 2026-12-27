@@ -1,0 +1,17 @@
+title: Suricata Network Scan Alert
+id: 9b5c3e4a-6d7f-4a8b-0c1d-3e4f5a6b7c8d
+status: test
+description: Detects Suricata ET SCAN signatures raised against lab hosts.
+author: Faizan Shahid
+date: 2026-12-27
+logsource:
+    product: suricata
+    service: eve
+detection:
+    selection:
+        alert.signature|contains: 'ET SCAN'
+    condition: selection
+level: medium
+tags:
+    - attack.discovery
+    - attack.t1046

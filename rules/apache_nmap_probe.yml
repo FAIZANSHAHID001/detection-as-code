@@ -1,0 +1,17 @@
+title: Apache Nmap User Agent Probe
+id: 1d7e5a6c-8f9b-4c0d-2e3f-5a6b7c8d9e0f
+status: test
+description: Detects HTTP requests carrying an Nmap user agent against lab web servers.
+author: Faizan Shahid
+date: 2026-12-27
+logsource:
+    product: apache
+    service: access
+detection:
+    selection:
+        UserAgent|contains: 'Nmap'
+    condition: selection
+level: medium
+tags:
+    - attack.discovery
+    - attack.t1046
