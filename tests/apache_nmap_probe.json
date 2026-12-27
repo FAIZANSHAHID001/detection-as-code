@@ -1,0 +1,9 @@
+{
+  "rule": "rules/apache_nmap_probe.yml",
+  "positive": [
+    {"UserAgent": "Mozilla/5.0 (compatible; Nmap Scripting Engine; https://nmap.org/book/nse.html)"}
+  ],
+  "negative": [
+    {"UserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0"}
+  ]
+}

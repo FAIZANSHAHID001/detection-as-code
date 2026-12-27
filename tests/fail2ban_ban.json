@@ -1,0 +1,9 @@
+{
+  "rule": "rules/fail2ban_ban.yml",
+  "positive": [
+    {"Image": "/usr/bin/fail2ban-server", "Message": "[sshd] Ban 203.0.113.10"}
+  ],
+  "negative": [
+    {"Image": "/usr/bin/fail2ban-server", "Message": "[sshd] Unban 203.0.113.10"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "rule": "rules/suricata_scan_alert.yml",
+  "positive": [
+    {"alert.signature": "ET SCAN Possible Nmap User-Agent Observed"}
+  ],
+  "negative": [
+    {"alert.signature": "ET POLICY DNS Query to .onion proxy"}
+  ]
+}

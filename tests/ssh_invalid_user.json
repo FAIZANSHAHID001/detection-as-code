@@ -1,0 +1,9 @@
+{
+  "rule": "rules/ssh_invalid_user.yml",
+  "positive": [
+    {"Image": "/usr/sbin/sshd", "Message": "Invalid user oracle from 203.0.113.10 port 51234"}
+  ],
+  "negative": [
+    {"Image": "/usr/sbin/sshd", "Message": "Accepted publickey for faizan from 198.51.100.5 port 51235 ssh2"}
+  ]
+}
